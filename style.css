@@ -67,7 +67,6 @@ header {
     font-size: 2.5rem;
     color: var(--mm-blue);
     font-family: 'Gill Sans MT', sans-serif;
-    text-transform: uppercase;
 }
 
 .cab nav {
@@ -125,12 +124,15 @@ header {
     background: linear-gradient(45deg, var(--mm-blue-title) 15%, var(--mm-blue) 45%, white);
 }
 
+.hero-texto .hero-title {
+    margin-bottom: 1rem;
+}
+
 .hero h1 {
     font-weight: 800;
     text-transform: uppercase;
     font-size: 2.5rem;
     letter-spacing: -0.2rem;
-    margin-bottom: 1rem;
 }
 
 .hero_p {

@@ -4,7 +4,8 @@ let current_lang = DEFAULT_LANG;
 const idiomas = {
 
     "gl": {
-        "slogan_musica_ponte": "A música como ponte, a lingua como fogar.",
+        "slogan_musica_ponte": "A música como ponte",
+        "slogan_lingua_fogar": "a lingua como fogar.",
         "slogan_lingua_musica": "Cada lingua constrúe unha forma única de ollar o mundo e a música é a chave para mostrar esa ollada ao resto.",
         "saber_mais": "Saber máis",
 
@@ -41,7 +42,8 @@ const idiomas = {
     },
 
     "oc-aranes": {
-        "slogan_musica_ponte": "Era musica coma pònt, era lengua coma lar.",
+        "slogan_musica_ponte": "Era musica coma pònt",
+        "slogan_lingua_fogar": "era lengua coma lar.",
         "slogan_lingua_musica": "Cada lengua bastís ua forma unica de guardar eth mon e era musica ei era clau entà mostrar aguesta guardada ath rèste.",
         "saber_mais": "Saber-ne mès",
 
@@ -77,7 +79,8 @@ const idiomas = {
     },
 
     "ca": {
-        "slogan_musica_ponte": "La música com a pont, la llengua com a llar.",
+        "slogan_musica_ponte": "La música com a pont",
+        "slogan_lingua_fogar": "la llengua com a llar.",
         "slogan_lingua_musica": "Cada llengua construeix una manera única de veure el món, i la música és la clau per revelar aquesta perspectiva als altres.",
         "saber_mais": "Saber-ne més",
 
@@ -113,7 +116,8 @@ const idiomas = {
     },
 
     "es": {
-        "slogan_musica_ponte": "La música como puente, la lengua como hogar.",
+        "slogan_musica_ponte": "La música como puente",
+        "slogan_lingua_fogar": "la lengua como hogar.",
         "slogan_lingua_musica": "Cada lengua construye una forma única de mirar el mundo y la música es la clave para mostrar esa mirada a los demás.",
         "saber_mais": "Saber más",
 
@@ -149,7 +153,8 @@ const idiomas = {
     },
 
     "eu": {
-        "slogan_musica_ponte": "Musika zubia, hizkuntza etxea.",
+        "slogan_musica_ponte": "Musika zubia",
+        "slogan_lingua_fogar": "hizkuntza etxea.",
         "slogan_lingua_musica": "Hizkuntza orok mundua ikusteko modu berezia eraikitzen du, eta musika da ikuspegi hori besteei agerian uzteko gakoa.",
         "saber_mais": "Informazio gehiago",
 
@@ -185,7 +190,8 @@ const idiomas = {
     },
 
     "ca-valencia": {
-        "slogan_musica_ponte": "La música com a pont, la llengua com a llar.",
+        "slogan_musica_ponte": "La música com a pont",
+        "slogan_lingua_fogar": "la llengua com a llar.",
         "slogan_lingua_musica": "Cada llengua construïx una forma única de mirar el món i la música és la clau per a mostrar eixa mirada a la resta.",
         "saber_mais": "Saber-ne més",
 
